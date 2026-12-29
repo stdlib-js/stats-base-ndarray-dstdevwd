@@ -4,7 +4,7 @@
 
 <section class="release" id="unreleased">
 
-## Unreleased (2026-12-22)
+## Unreleased (2026-12-29)
 
 <section class="features">
 
@@ -22,6 +22,7 @@
 
 <details>
 
+-   [`b59842a`](https://github.com/stdlib-js/stdlib/commit/b59842a614e5a733ba064ebe6476fc1d7d22356d) - **docs:** use `Float64Tensor0D` in `stats/base/ndarray/dstdevwd` [(#17871)](https://github.com/stdlib-js/stdlib/pull/17871) _(by Kartik)_
 -   [`7f6bdb8`](https://github.com/stdlib-js/stdlib/commit/7f6bdb83e2293a2f8491934ce00b58045d4a6178) - **docs:** update Markdown equation elements _(by stdlib-bot)_
 -   [`510c927`](https://github.com/stdlib-js/stdlib/commit/510c9272f9a28568b5e965317b462cedb6b7da85) - **docs:** update Markdown equation elements _(by stdlib-bot)_
 -   [`e7fb241`](https://github.com/stdlib-js/stdlib/commit/e7fb2413b825114ae024b3128ff28873da5bb9c9) - **docs:** update Markdown equation SVGs _(by stdlib-bot)_
@@ -39,9 +40,10 @@
 
 ### Contributors
 
-A total of 3 people contributed to this release. Thank you to the following contributors:
+A total of 4 people contributed to this release. Thank you to the following contributors:
 
 -   Athan Reines
+-   Kartik
 -   Philipp Burckhardt
 -   Ujjwal Verma
 
